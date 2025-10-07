@@ -285,6 +285,7 @@
                                 <option value="Dana Bos">Dana BOS</option>
                                 <option value="Infaq">Infaq</option>
                                 <option value="Donasi">Donasi</option>
+                                <option value="Hutang">Hutang</option>
                                 <option value="Gaji">Gaji Guru & Staf</option>
                                 <option value="Ujian">Ujian</option>
                                 <option value="Konsumsi">Konsumsi</option>
@@ -674,6 +675,7 @@
                                 <option value="Dana Bos">Dana BOS</option>
                                 <option value="Infaq">Infaq</option>
                                 <option value="Donasi">Donasi</option>
+                                <option value="Hutang">Hutang</option>
                                 <option value="Gaji">Gaji Guru & Staf</option>
                                 <option value="Ujian">Ujian</option>
                                 <option value="Konsumsi">Konsumsi</option>
