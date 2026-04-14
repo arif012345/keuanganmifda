@@ -284,18 +284,21 @@
                             <select class="form-select" id="kategori" required>
                                 <option value="Dana Bos">Dana BOS</option>
                                 <option value="Infaq">Infaq</option>
-                                <option value="Donasi">Donasi</option>
-                                <option value="Hutang">Hutang</option>
-                                <option value="Gaji">Gaji Guru & Staf</option>
-                                <option value="Ujian">Ujian</option>
-                                <option value="Konsumsi">Konsumsi</option>
-                                <option value="Prestasi">Prestasi</option>
-                                <option value="Peralatan">Peralatan Madrasah</option>
-                                <option value="Sarpras">Sarpras</option>
-                                <option value="Kompetensi">Kompetensi Guru/Tendik</option>
-                                <option value="Pengadaan">Pengadaan Buku</option>
-                                <option value="Pengembangan">Pengembangan Kurikulum</option>
-                                <option value="Lainnya">Lainnya</option>
+                                <option value="Pembayaran Ujian">Pembayaran Ujian</option>
+                                <option value="Pembayaran Haflah">Pembayaran Haflah</option>
+                                <option value="Bina Prestasi">Bina Prestasi</option>
+                                <option value="Donatur">Donatur</option>
+                                <option value="Usaha">Usaha</option>
+                                <option value="Standar Isi">Standar Isi</option>
+                                <option value="Standar Proses">Standar Proses</option>
+                                <option value="Standar Kompetensi Lulusan">Standar Kompetensi Lulusan</option>
+                                <option value="Standar Pendidik dan Tendik">Standar Pendidik dan Tendik</option>
+                                <option value="Standar Sarana Prasarana">Standar Sarana Prasarana</option>
+                                <option value="Standar Pengelolaan">Standar Pengelolaan</option>
+                                <option value="Standar Pembiayaan">Standar Pembiayaan</option>
+                                <option value="Standar Penilaian">Standar Penilaian</option>
+                                <option value="Kegiatan Tahunan">Kegiatan Tahunan</option>
+                                <option value="Lain-lain">Lain-lain</option>
                             </select>
                         </div>
                         <div class="col-md-9">
