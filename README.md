@@ -287,7 +287,7 @@
                                 <option value="Pembayaran Ujian">Pembayaran Ujian</option>
                                 <option value="Pembayaran Haflah">Pembayaran Haflah</option>
                                 <option value="Bina Prestasi">Bina Prestasi</option>
-                                <option value="Donatur">Donatur</option>
+                                <option value="Donasi">Donasi</option>
                                 <option value="Usaha">Usaha</option>
                                 <option value="Standar Isi">Standar Isi</option>
                                 <option value="Standar Proses">Standar Proses</option>
